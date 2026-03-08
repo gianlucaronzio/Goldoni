@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Il Teatro di Carlo Goldoni — Vita, Opere e Riforma Teatrale</title>
+<meta name="description" content="Un'esplorazione completa del teatro di Carlo Goldoni: biografia, la rivoluzione teatrale, Mirandolina, temi, linguaggio, realismo, glossario e quiz interattivo.">
+<meta name="keywords" content="Carlo Goldoni, La Locandiera, Mirandolina, teatro italiano, Settecento, riforma teatrale, Commedia dell'Arte, Illuminismo, Venezia">
+<meta name="author" content="Carlo Goldoni — Progetto didattico">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#1A1208">
+
+<!-- Open Graph / Social sharing -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Il Teatro di Carlo Goldoni">
+<meta property="og:description" content="Biografia, rivoluzione teatrale, Mirandolina, temi, linguaggio, realismo e quiz interattivo sul più grande commediografo italiano del Settecento.">
+<meta property="og:locale" content="it_IT">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Il Teatro di Carlo Goldoni">
+<meta name="twitter:description" content="Esplora la vita e le opere di Carlo Goldoni: dalla Commedia dell'Arte alla Locandiera, dall'Illuminismo al realismo veneziano.">
+
+<!-- Favicon inline SVG as data URI -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎭</text></svg>">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root {
+  --gold:#C9973A; --gold-light:#E8C170; --gold-dark:#8B6520;
+  --cream:#F5EDD8; --cream-dark:#E8D9B8;
+  --ink:#1A1208; --ink-mid:#3D2E0E; --ink-light:#6B5230;
+  --red-velvet:#8B1A1A; --parchment:#F0E6CC;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%}
+body{font-family:'Crimson Pro',Georgia,serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+
+/* PAGE SYSTEM */
+.page{display:none;min-height:calc(100vh - 64px);padding-top:64px;animation:pageIn .22s ease}
+.page.active{display:block}
+#page-home{display:none;align-items:center;justify-content:center;position:relative;overflow:hidden;min-height:100vh}
+#page-home.active{display:flex}
+@keyframes pageIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+
+/* NAVBAR */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;background:var(--ink);border-bottom:3px solid var(--gold);padding:0 1.2rem}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:1500px;margin:0 auto;height:64px}
+.nav-logo{font-family:'Playfair Display',serif;font-size:1rem;color:var(--gold-light);font-style:italic;cursor:pointer;white-space:nowrap;flex-shrink:0;background:none;border:none}
+.nav-links{display:flex;list-style:none;flex-wrap:wrap}
+.nav-links li button{display:block;padding:.4rem .52rem;color:var(--cream-dark);background:none;border:none;border-bottom:2px solid transparent;font-family:'Crimson Pro',serif;font-size:.74rem;font-weight:400;letter-spacing:.055em;text-transform:uppercase;cursor:pointer;transition:color .2s,border-color .2s;white-space:nowrap}
+.nav-links li button:hover,.nav-links li button.active{color:var(--gold-light);border-bottom-color:var(--gold)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:5px;background:none;border:none}
+.nav-toggle span{width:24px;height:2px;background:var(--gold-light);display:block}
+
+/* INNER */
+.page-inner{max-width:1100px;margin:0 auto;padding:3.5rem 2rem 5rem}
+
+/* SECTION HEADER */
+.section-header{text-align:center;margin-bottom:3.5rem}
+.section-number{font-size:.77rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:.6rem}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,4vw,2.9rem);font-weight:700;color:var(--ink);line-height:1.1;margin-bottom:1rem}
+.section-title em{color:var(--red-velvet);font-style:italic}
+.section-title.light{color:var(--cream)}
+.ornament{display:flex;align-items:center;justify-content:center;gap:1rem;margin:1rem 0}
+.ornament::before,.ornament::after{content:'';height:1px;width:60px;background:var(--gold)}
+.ornament span{color:var(--gold)}
+
+/* BACKGROUNDS */
+.bg-dark{background:var(--ink)}
+.bg-dark .section-number{color:var(--gold-dark)}
+.bg-dark p{color:rgba(245,237,216,.82)}
+.bg-parchment{background:var(--parchment)}
+.bg-cream-dark{background:var(--cream-dark)}
+.bg-ink-soft{background:#211508}
+
+/* HOME */
+#page-home{background:radial-gradient(ellipse at 20% 50%,rgba(139,101,32,.15) 0%,transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(139,26,26,.1) 0%,transparent 50%),linear-gradient(160deg,#1A1208 0%,#2E1F08 40%,#1A0E04 100%)}
+.h-ring{position:absolute;width:500px;height:500px;border-radius:50%;border:1px solid rgba(201,151,58,.12);top:50%;left:50%;transform:translate(-50%,-50%);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+.hero-content{position:relative;z-index:2;text-align:center;padding:2rem;max-width:840px}
+.h-pre{font-size:.84rem;letter-spacing:.4em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem}
+.h-title{font-family:'Playfair Display',serif;font-size:clamp(3rem,9vw,7.5rem);font-weight:900;line-height:.9;color:var(--cream);margin-bottom:.5rem}
+.h-title span{display:block;color:var(--gold-light);font-style:italic;font-size:.65em}
+.h-quote{font-family:'IM Fell English',serif;font-size:1.1rem;color:rgba(245,237,216,.65);font-style:italic;margin:1.8rem 0 2.5rem;line-height:1.6}
+.h-divider{display:flex;align-items:center;justify-content:center;gap:1rem;margin-bottom:2.5rem}
+.h-divider::before,.h-divider::after{content:'';height:1px;width:80px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.h-divider span{color:var(--gold)}
+.h-date{font-size:.82rem;letter-spacing:.3em;color:var(--gold-dark);text-transform:uppercase}
+.h-btns{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-top:2.5rem}
+.h-btn{background:rgba(201,151,58,.1);border:1px solid rgba(201,151,58,.4);color:var(--gold-light);font-family:'Crimson Pro',serif;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase;padding:.5rem 1rem;cursor:pointer;transition:all .2s}
+.h-btn:hover{background:rgba(201,151,58,.25);border-color:var(--gold);color:var(--cream)}
+
+/* BIO */
+.bio-grid{display:grid;grid-template-columns:220px 1fr;gap:3.5rem;align-items:start}
+.portrait-frame{background:var(--ink);padding:1.5rem;border:1px solid var(--gold-dark);text-align:center;position:sticky;top:80px}
+.portrait-emoji{font-size:4.5rem;display:block;margin:1rem 0}
+.portrait-name{font-family:'Playfair Display',serif;font-size:1rem;color:var(--gold-light);font-style:italic}
+.portrait-years{font-size:.78rem;letter-spacing:.14em;color:var(--gold-dark);margin-top:.3rem}
+.bio-timeline{border-left:2px solid var(--gold-dark);padding-left:2rem}
+.bio-event{margin-bottom:2.2rem;position:relative}
+.bio-event::before{content:'';position:absolute;left:-2.45rem;top:.4rem;width:10px;height:10px;border-radius:50%;background:var(--gold);border:2px solid var(--cream)}
+.bio-year{font-family:'Playfair Display',serif;font-size:.97rem;font-weight:700;color:var(--red-velvet);margin-bottom:.3rem}
+.bio-text{font-size:1.02rem;line-height:1.75;color:var(--ink-mid)}
+
+/* VENEZIA */
+.v-intro{font-size:1.07rem;line-height:1.8;color:rgba(245,237,216,.75);text-align:center;max-width:760px;margin:0 auto 3rem;font-style:italic}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.8rem}
+.v-card{background:rgba(255,255,255,.04);border:1px solid rgba(201,151,58,.2);border-bottom:3px solid var(--gold);padding:2rem 1.8rem;transition:transform .25s}
+.v-card:hover{transform:translateY(-4px)}
+.v-card-icon{font-size:2.2rem;display:block;margin-bottom:.8rem}
+.v-card-title{font-family:'Playfair Display',serif;font-size:1.07rem;color:var(--gold-light);margin-bottom:.6rem}
+.v-card-text{font-size:.92rem;line-height:1.7;color:rgba(245,237,216,.72)}
+
+/* ILLUMINISMO */
+.ill-layout{display:grid;grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+.ill-text p{font-size:1.03rem;line-height:1.85;color:var(--ink-mid);margin-bottom:1.3rem}
+.pillar{display:flex;gap:1rem;align-items:flex-start;background:rgba(201,151,58,.06);padding:1.1rem 1.3rem;border-left:3px solid var(--gold);margin-bottom:1rem}
+.pillar-icon{font-size:1.5rem;flex-shrink:0}
+.pillar-content strong{display:block;font-family:'Playfair Display',serif;color:var(--ink);margin-bottom:.2rem;font-size:.92rem}
+.pillar-content span{font-size:.9rem;color:var(--ink-light);line-height:1.55}
+
+/* RIVOLUZIONE */
+.riv-intro{font-size:1.05rem;line-height:1.8;color:rgba(245,237,216,.78);text-align:center;max-width:750px;margin:0 auto 3rem}
+.tappa{display:grid;grid-template-columns:100px 1fr;gap:0 2rem;margin-bottom:2.5rem;position:relative}
+.tappa::after{content:'';position:absolute;left:50px;top:55px;bottom:-2.5rem;width:1px;background:rgba(201,151,58,.2)}
+.tappa:last-child::after{display:none}
+.t-circle{width:52px;height:52px;border-radius:50%;background:var(--gold);color:var(--ink);font-family:'Playfair Display',serif;font-weight:900;font-size:1.3rem;display:flex;align-items:center;justify-content:center;margin:0 auto .4rem}
+.t-year{font-size:.72rem;letter-spacing:.12em;color:var(--gold-dark);text-align:center;text-transform:uppercase}
+.t-body{background:rgba(245,237,216,.04);border:1px solid rgba(201,151,58,.18);padding:1.5rem 1.8rem}
+.t-title{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold-light);margin-bottom:.5rem}
+.t-text{font-size:.93rem;line-height:1.72;color:rgba(245,237,216,.72);margin-bottom:.8rem}
+.t-detail{font-size:.9rem;line-height:1.68;color:rgba(245,237,216,.6);margin-bottom:.8rem;padding-left:.8rem;border-left:2px solid rgba(201,151,58,.3);font-style:italic}
+.t-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{background:rgba(201,151,58,.12);border:1px solid rgba(201,151,58,.35);color:var(--gold-light);font-size:.82rem;font-style:italic;padding:.2rem .65rem}
+
+/* RIVOLUZIONE EXTRA SECTIONS */
+.riv-pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem;margin-top:3rem}
+.riv-pillar{background:rgba(245,237,216,.04);border:1px solid rgba(201,151,58,.18);border-top:3px solid var(--gold);padding:1.5rem}
+.riv-pillar-icon{font-size:1.8rem;display:block;margin-bottom:.7rem}
+.riv-pillar-title{font-family:'Playfair Display',serif;font-size:1rem;color:var(--gold-light);margin-bottom:.5rem}
+.riv-pillar-text{font-size:.9rem;line-height:1.68;color:rgba(245,237,216,.68)}
+.riv-section-title{font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--gold-light);margin:3rem 0 1.5rem;padding-bottom:.5rem;border-bottom:1px solid rgba(201,151,58,.25)}
+
+/* CITAZIONI */
+.quotes-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:2rem}
+.q-card{background:white;padding:2.2rem 1.8rem;border-top:3px solid var(--gold);position:relative}
+.q-mark{font-family:'Playfair Display',serif;font-size:4.5rem;line-height:1;color:var(--gold-light);opacity:.22;position:absolute;top:.4rem;left:1rem}
+.q-text{font-family:'IM Fell English',serif;font-size:1.07rem;font-style:italic;line-height:1.78;color:var(--ink-mid);margin-bottom:1rem;position:relative;z-index:1}
+.q-source{font-size:.82rem;letter-spacing:.1em;color:var(--gold-dark);text-transform:uppercase;font-weight:600}
+.q-work{display:block;font-style:italic;text-transform:none;letter-spacing:0;font-weight:400;color:var(--ink-light);margin-top:.15rem}
+
+/* LOCANDIERA */
+.loc-hero{background:var(--ink);padding:3rem 2.5rem;border:1px solid rgba(201,151,58,.25);text-align:center;margin-bottom:3rem}
+.loc-title{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,6vw,4.5rem);font-style:italic;color:var(--gold-light);margin-bottom:.8rem}
+.loc-tagline{font-family:'IM Fell English',serif;font-size:1.05rem;color:rgba(245,237,216,.55);font-style:italic;margin-bottom:2rem}
+.loc-meta{display:flex;justify-content:center;gap:2.5rem;flex-wrap:wrap}
+.loc-meta-label{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-dark);display:block;margin-bottom:.2rem}
+.loc-meta-value{font-family:'Playfair Display',serif;font-size:.95rem;color:var(--cream)}
+.loc-stitle{font-family:'Playfair Display',serif;font-size:1.25rem;color:var(--ink);margin-bottom:1.2rem;padding-bottom:.6rem;border-bottom:1px solid var(--gold-dark)}
+.loc-stitle.light{color:var(--cream);border-bottom-color:rgba(201,151,58,.3)}
+.loc-text{font-size:1.02rem;line-height:1.82;color:var(--ink-mid)}
+.loc-text+.loc-text{margin-top:.9rem}
+
+/* MIRANDOLINA deep dive */
+.mira-layout{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-bottom:3rem}
+.mira-quote{background:var(--ink);padding:2rem;border-left:4px solid var(--gold);margin:2rem 0}
+.mira-quote p{font-family:'IM Fell English',serif;font-size:1.1rem;font-style:italic;color:rgba(245,237,216,.85);line-height:1.75}
+.mira-quote cite{display:block;font-size:.82rem;color:var(--gold-dark);letter-spacing:.1em;text-transform:uppercase;margin-top:.8rem;font-style:normal}
+.theme-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.5rem;margin-bottom:3rem}
+.theme-card{padding:1.8rem;border:1px solid var(--gold-dark);border-top:4px solid var(--gold);background:rgba(201,151,58,.04)}
+.theme-icon{font-size:1.8rem;display:block;margin-bottom:.7rem}
+.theme-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--red-velvet);margin-bottom:.6rem}
+.theme-text{font-size:.93rem;line-height:1.7;color:var(--ink-mid)}
+.social-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;margin-bottom:2rem}
+.social-card{background:var(--parchment);padding:1.8rem;border-bottom:3px solid var(--gold-dark)}
+.social-title{font-family:'Playfair Display',serif;font-size:1.05rem;color:var(--ink);margin-bottom:.7rem}
+.social-text{font-size:.93rem;line-height:1.72;color:var(--ink-mid)}
+.lang-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.3rem;margin-bottom:2rem}
+.lang-card{background:white;border:1px solid var(--cream-dark);border-left:4px solid var(--gold);padding:1.4rem}
+.lang-title{font-family:'Playfair Display',serif;font-size:.98rem;color:var(--red-velvet);margin-bottom:.5rem;font-weight:700}
+.lang-text{font-size:.9rem;line-height:1.65;color:var(--ink-mid)}
+.lang-example{font-family:'IM Fell English',serif;font-style:italic;color:var(--ink-light);font-size:.88rem;margin-top:.5rem;padding-top:.5rem;border-top:1px dashed var(--cream-dark)}
+
+/* PERS LIST */
+.pers-list{list-style:none;display:flex;flex-direction:column;gap:.9rem}
+.pers-list li{display:flex;gap:.7rem;padding:.9rem;background:rgba(201,151,58,.06);border-left:2px solid var(--gold-dark)}
+.pers-name{font-family:'Playfair Display',serif;font-size:.9rem;font-weight:700;color:var(--red-velvet);min-width:130px;flex-shrink:0}
+.pers-desc{font-size:.9rem;color:var(--ink-mid);line-height:1.5}
+
+/* LOC-GRID (keep for structure) */
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;margin-bottom:2.5rem}
+.loc-full{grid-column:1 / -1}
+
+/* YT button */
+.yt-btn{display:flex;align-items:center;gap:.8rem;background:#CC0000;color:white;padding:.9rem 2rem;text-decoration:none;font-family:'Crimson Pro',serif;font-size:1rem;font-weight:600;transition:background .2s,transform .2s;width:fit-content;margin:1.5rem auto 0}
+.yt-btn:hover{background:#AA0000;transform:translateY(-2px)}
+
+/* GLOSSARIO */
+.glos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.3rem}
+.glos-item{background:white;border:1px solid var(--cream-dark);border-top:3px solid var(--gold);padding:1.4rem;transition:box-shadow .2s}
+.glos-item:hover{box-shadow:0 4px 18px rgba(139,101,32,.13)}
+.glos-term{font-family:'Playfair Display',serif;font-size:1rem;font-weight:700;color:var(--red-velvet);margin-bottom:.45rem}
+.glos-def{font-size:.91rem;line-height:1.62;color:var(--ink-mid)}
+
+/* QUIZ */
+.quiz-wrap{max-width:760px;margin:0 auto}
+.qz-counter{font-size:.82rem;letter-spacing:.2em;color:var(--gold-dark);text-align:right;margin-bottom:.5rem;text-transform:uppercase}
+.qz-bar{background:rgba(255,255,255,.1);height:4px;border-radius:2px;margin-bottom:2rem;overflow:hidden}
+.qz-fill{height:100%;background:var(--gold);border-radius:2px;transition:width .35s ease}
+.qz-qcard{background:rgba(245,237,216,.04);border:1px solid rgba(201,151,58,.2);padding:2rem;margin-bottom:1.5rem}
+.qz-qtext{font-family:'Playfair Display',serif;font-size:1.18rem;color:var(--cream);line-height:1.5}
+.qz-opts{display:flex;flex-direction:column;gap:.75rem;margin-bottom:1.5rem}
+.qz-opt{background:rgba(245,237,216,.04);border:1px solid rgba(201,151,58,.2);color:rgba(245,237,216,.8);padding:.9rem 1.3rem;text-align:left;cursor:pointer;font-family:'Crimson Pro',serif;font-size:.97rem;transition:all .2s;display:flex;align-items:center;gap:.9rem}
+.qz-opt:hover:not(.dis){background:rgba(201,151,58,.12);border-color:rgba(201,151,58,.5);color:var(--cream)}
+.qz-opt.ok{background:rgba(46,139,46,.2);border-color:#4CAF50;color:#90EE90}
+.qz-opt.no{background:rgba(139,26,26,.3);border-color:#C0392B;color:#FF9999}
+.qz-opt.dis{cursor:default}
+.opt-letter{width:26px;height:26px;border-radius:50%;background:rgba(201,151,58,.2);color:var(--gold-light);display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:700;flex-shrink:0}
+.qz-fb{padding:.9rem 1.3rem;margin-bottom:1.3rem;font-size:.93rem;line-height:1.6;display:none}
+.qz-fb.show{display:block}
+.qz-fb.ok-fb{background:rgba(46,139,46,.15);border-left:3px solid #4CAF50;color:#B0FFB0}
+.qz-fb.no-fb{background:rgba(139,26,26,.2);border-left:3px solid #C0392B;color:#FFB0B0}
+.qz-nav{display:flex;justify-content:space-between;align-items:center}
+.qz-btn{padding:.8rem 2rem;font-family:'Crimson Pro',serif;font-size:.97rem;font-weight:600;letter-spacing:.07em;cursor:pointer;transition:all .2s;border:none}
+.qz-prev{background:transparent;border:1px solid rgba(201,151,58,.4);color:var(--gold-dark)}
+.qz-prev:hover:not(:disabled){background:rgba(201,151,58,.1);color:var(--gold);border-color:var(--gold)}
+.qz-prev:disabled{opacity:.3;cursor:default}
+.qz-next{background:var(--gold);color:var(--ink)}
+.qz-next:hover{background:var(--gold-light)}
+.qz-score{text-align:center;padding:3rem 2rem;display:none}
+.qz-score.show{display:block}
+.score-num{font-family:'Playfair Display',serif;font-size:5rem;font-weight:900;color:var(--gold-light);line-height:1;margin:1rem 0}
+.score-txt{font-family:'IM Fell English',serif;font-size:1.2rem;font-style:italic;color:rgba(245,237,216,.7);margin-bottom:2rem}
+.qz-restart{background:var(--gold);color:var(--ink);padding:.85rem 2.5rem;font-family:'Crimson Pro',serif;font-size:1rem;font-weight:700;border:none;cursor:pointer}
+.qz-restart:hover{background:var(--gold-light)}
+
+/* FOOTER */
+footer{background:#0D0A05;color:rgba(245,237,216,.4);text-align:center;padding:2.5rem 2rem;font-size:.83rem;border-top:1px solid rgba(201,151,58,.2)}
+.footer-title{font-family:'Playfair Display',serif;font-size:1.1rem;color:var(--gold-dark);font-style:italic;margin-bottom:.4rem}
+footer.dark{background:#0D0A05;border-top:1px solid rgba(201,151,58,.2);color:rgba(245,237,216,.4)}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .nav-toggle{display:flex}
+  .nav-links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--ink);flex-direction:column;border-top:1px solid var(--gold-dark);padding:.5rem 0}
+  .nav-links.open{display:flex}
+  .bio-grid,.ill-layout,.mira-layout,.loc-grid,.social-grid{grid-template-columns:1fr}
+  .portrait-frame{position:static;max-width:260px;margin:0 auto}
+  .tappa{grid-template-columns:76px 1fr;gap:0 1.2rem}
+  .tappa::after{left:38px}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="nav-inner">
+    <button class="nav-logo" onclick="showPage('home')">✦ Carlo Goldoni</button>
+    <button class="nav-toggle" onclick="document.getElementById('nl').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nl">
+      <li><button onclick="showPage('biografia')" data-page="biografia">Biografia</button></li>
+      <li><button onclick="showPage('venezia')" data-page="venezia">Venezia</button></li>
+      <li><button onclick="showPage('illuminismo')" data-page="illuminismo">Illuminismo</button></li>
+      <li><button onclick="showPage('rivoluzione')" data-page="rivoluzione">Rivoluzione</button></li>
+      <li><button onclick="showPage('mirandolina')" data-page="mirandolina">Mirandolina</button></li>
+      <li><button onclick="showPage('temi')" data-page="temi">Temi</button></li>
+      <li><button onclick="showPage('linguaggio')" data-page="linguaggio">Linguaggio</button></li>
+      <li><button onclick="showPage('citazioni')" data-page="citazioni">Teatro &amp; Mondo</button></li>
+      <li><button onclick="showPage('locandiera')" data-page="locandiera">La Locandiera</button></li>
+      <li><button onclick="showPage('glossario')" data-page="glossario">Glossario</button></li>
+      <li><button onclick="showPage('quiz')" data-page="quiz">Quiz</button></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===== HOME ===== -->
+<div id="page-home" class="page active">
+  <div class="h-ring"></div>
+  <div class="hero-content">
+    <p class="h-pre">Il Teatro Italiano del Settecento</p>
+    <h1 class="h-title">Carlo<span>Goldoni</span></h1>
+    <div class="h-divider"><span>✦</span></div>
+    <p class="h-quote">«Ho trovato il mondo del teatro vuoto di verità,<br>ho voluto riempirlo di vita»</p>
+    <p class="h-date">Venezia, 1707 — Parigi, 1793</p>
+
+  </div>
+</div>
+
+<!-- ===== BIOGRAFIA ===== -->
+<div id="page-biografia" class="page">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">I · Prima sezione</p>
+      <h2 class="section-title">Biografia</h2>
+      <div class="ornament"><span>✦</span></div>
+      <p style="font-style:italic;color:var(--ink-light);font-size:1rem">Una vita avventurosa al servizio del teatro</p>
+    </div>
+    <div class="bio-grid">
+      <div><div class="portrait-frame"><span class="portrait-emoji">🎭</span><div class="portrait-name">Carlo Osvaldo Goldoni</div><div class="portrait-years">Venezia 25 febbraio 1707<br>Parigi 6 febbraio 1793</div></div></div>
+      <div class="bio-timeline">
+        <div class="bio-event"><div class="bio-year">1707 — La nascita</div><p class="bio-text">Carlo Goldoni nasce a Venezia il 25 febbraio 1707 da Giulio Goldoni, medico, e Margherita Salvioni. Fin da bambino manifesta una passione incontenibile per il teatro: a otto anni scrive già una commedia.</p></div>
+        <div class="bio-event"><div class="bio-year">1719 — La fuga romantica</div><p class="bio-text">A dodici anni fugge da Rimini su un brigantino di comici, attraito dall'avventura e dallo spettacolo. Questo episodio rivela già la natura del personaggio: irrequieto, curioso, amante della vita.</p></div>
+        <div class="bio-event"><div class="bio-year">1731 — Laurea in Giurisprudenza</div><p class="bio-text">Si laurea in legge a Padova. Esercita la professione di avvocato a Venezia, ma il teatro resta la sua vera vocazione. Questa doppia vita lo arricchisce di una straordinaria conoscenza degli ambienti sociali.</p></div>
+        <div class="bio-event"><div class="bio-year">1734–1762 — Il grande periodo veneziano</div><p class="bio-text">Collabora con diversi teatri veneziani. Dal 1748 al 1753 lavora al Teatro Sant'Angelo; poi al Teatro San Luca. Sono gli anni della grande produzione: più di 150 commedie, la battaglia con Chiari e Gozzi, la rivoluzione teatrale compiuta.</p></div>
+        <div class="bio-event"><div class="bio-year">1762 — Parigi</div><p class="bio-text">Invitato dalla Comédie-Italienne di Parigi, lascia definitivamente Venezia. In Francia è accolto come maestro. Insegna italiano alle principesse reali, scrive per il teatro francese e redige le sue Memorie in lingua francese.</p></div>
+        <div class="bio-event"><div class="bio-year">1793 — La morte</div><p class="bio-text">Muore a Parigi il 6 febbraio 1793, povero e dimenticato. Il giorno dopo la sua morte, la Convenzione Nazionale gli restituisce simbolicamente la pensione soppressa. Tardi, ma la sua eredità è eterna.</p></div>
+      </div>
+    </div>
+  </div>
+  <footer><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== VENEZIA ===== -->
+<div id="page-venezia" class="page bg-dark">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">II · Seconda sezione</p>
+      <h2 class="section-title light">Venezia al tempo di <em>Goldoni</em></h2>
+      <div class="ornament"><span>✦</span></div>
+    </div>
+    <p class="v-intro">La Venezia settecentesca è una città in bilico tra grandezza e declino: ancora dominatrice del Mediterraneo nella memoria, già sfidante il tramonto della Serenissima. È in questo crogiuolo vivace e contraddittorio che nasce il teatro goldoniano.</p>
+    <div class="cards-grid">
+      <div class="v-card"><span class="v-card-icon">🏛️</span><div class="v-card-title">La Serenissima in declino</div><p class="v-card-text">Nel Settecento Venezia mantiene la parvenza di potenza internazionale, ma la sua egemonia commerciale si è erosa. La nobiltà vive di rendite antiche, mentre una nuova borghesia mercantile guadagna spazio e voce.</p></div>
+      <div class="v-card"><span class="v-card-icon">🎭</span><div class="v-card-title">Il teatro come specchio</div><p class="v-card-text">Venezia conta sette teatri pubblici: un primato europeo. Il teatro è intrattenimento popolare e luogo di incontro sociale. Il pubblico — dai gondolieri ai patrizi — pretende ridere, commuoversi, riconoscersi.</p></div>
+      <div class="v-card"><span class="v-card-icon">🎪</span><div class="v-card-title">La Commedia dell'Arte</div><p class="v-card-text">La tradizione delle maschere (Arlecchino, Pantalone, il Dottore) domina le scene da due secoli. Gli attori improvvisano su canovacci: la tradizione è radicata ma, agli occhi di Goldoni, anche esaurita e artificiosa.</p></div>
+      <div class="v-card"><span class="v-card-icon">☕</span><div class="v-card-title">Caffè e salotti</div><p class="v-card-text">I caffè — come il Florian in Piazza San Marco, aperto nel 1720 — sono i nuovi centri del dibattito intellettuale. Si discute di filosofia, politica, teatro. Goldoni frequenta questi ambienti e li trasferisce sulla scena.</p></div>
+      <div class="v-card"><span class="v-card-icon">⚜️</span><div class="v-card-title">La borghesia ascendente</div><p class="v-card-text">Mercanti, bottegai, avvocati, artigiani: la borghesia veneziana è la vera protagonista del secolo. Goldoni li porta in scena, dando dignità e spessore a classi sociali che la commedia tradizionale aveva ignorato.</p></div>
+      <div class="v-card"><span class="v-card-icon">🌊</span><div class="v-card-title">La laguna come universo</div><p class="v-card-text">Gondolieri, pescatori di Burano e Chioggia, mercanti di Rialto: Goldoni esplora ogni angolo della laguna. Le sue commedie sono un documento sociologico straordinario di una città e di un'epoca.</p></div>
+    </div>
+  </div>
+  <footer class="dark"><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== ILLUMINISMO ===== -->
+<div id="page-illuminismo" class="page">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">III · Terza sezione</p>
+      <h2 class="section-title">Goldoni e <em>l'Illuminismo</em></h2>
+      <div class="ornament"><span>✦</span></div>
+    </div>
+    <div class="ill-layout">
+      <div class="ill-text">
+        <p>Goldoni è figlio dell'Illuminismo italiano, quel movimento di pensiero che nel Settecento diffonde in Europa i valori della ragione, del progresso, della critica alle istituzioni consolidate. Il teatro diventa per lui uno strumento di educazione civile e morale.</p>
+        <p>Come i philosophes francesi (Voltaire, Diderot, Montesquieu), Goldoni crede che la letteratura debba essere utile, che rappresentare la realtà con onestà possa migliorare i costumi. La sua riforma è anche una riforma etica.</p>
+        <p>I due «libri» di Goldoni — il Mondo e il Teatro — rispecchiano il metodo illuminista: osservazione empirica della realtà e conoscenza approfondita della tradizione artistica come fondamento di ogni innovazione.</p>
+        <p>Non manca però un atteggiamento prudente: Goldoni critica i vizi sociali senza mai diventare rivoluzionario politico. La sua è una satira bonaria, morale più che ideologica.</p>
+      </div>
+      <div>
+        <div class="pillar"><span class="pillar-icon">💡</span><div class="pillar-content"><strong>La Ragione come guida</strong><span>Il teatro deve essere razionale, verosimile, lontano dall'inverosimile farsesco. I personaggi agiscono per motivazioni comprensibili e umane.</span></div></div>
+        <div class="pillar"><span class="pillar-icon">🔬</span><div class="pillar-content"><strong>Osservazione del reale</strong><span>Come uno scienziato, Goldoni osserva la società veneziana e la trasferisce sulla scena senza idealizzazioni né caricature eccessive.</span></div></div>
+        <div class="pillar"><span class="pillar-icon">⚖️</span><div class="pillar-content"><strong>Critica dei costumi</strong><span>Avarizia, ipocrisia, arrivismo sociale, misoginia: Goldoni porta in scena i difetti umani per educare il pubblico attraverso il riso.</span></div></div>
+        <div class="pillar"><span class="pillar-icon">🤝</span><div class="pillar-content"><strong>Valorizzazione della borghesia</strong><span>In linea con la visione illuminista, il merito e il lavoro prevalgono sulla nascita. La borghesia onesta è spesso l'eroina morale delle sue commedie.</span></div></div>
+        <div class="pillar"><span class="pillar-icon">🌍</span><div class="pillar-content"><strong>Il teatro come scuola</strong><span>«Il teatro è una scuola del mondo» scrive Goldoni. La commedia non deve solo divertire, ma anche insegnare virtù civili e comportamenti corretti.</span></div></div>
+      </div>
+    </div>
+  </div>
+  <footer><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== RIVOLUZIONE ===== -->
+<div id="page-rivoluzione" class="page bg-dark">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">IV · Quarta sezione</p>
+      <h2 class="section-title light">La Rivoluzione <em>Teatrale</em></h2>
+      <div class="ornament"><span>✦</span></div>
+    </div>
+    <p class="riv-intro">La riforma goldoniana non è un evento improvviso, ma un percorso graduale e meditato. Goldoni non distrugge la tradizione: la trasforma dall'interno, guadagnando il pubblico palmo a palmo. Sette dimensioni fondamentali definiscono questa rivoluzione.</p>
+
+    <h3 class="riv-section-title">Le tappe cronologiche</h3>
+    <div class="tappa">
+      <div><div class="t-circle">1</div><div class="t-year">1734–1743</div></div>
+      <div class="t-body">
+        <div class="t-title">Il canovaccio scritto</div>
+        <p class="t-text">Goldoni inizia inserendo parti scritte nei canovacci della Commedia dell'Arte, mantenendo ancora le maschere tradizionali. È un compromesso strategico: innovare senza spaventare il pubblico né gli attori, abituati all'improvvisazione.</p>
+        <p class="t-detail">Con il <em>Momolo cortesan</em> (1738) Goldoni redige per la prima volta la parte del protagonista per intero, lasciando il resto all'improvvisazione. Un piccolo passo rivoluzionario.</p>
+        <div class="t-tags"><span class="tag">Momolo cortesan (1738)</span><span class="tag">Il Mercato di Malmantile (1741)</span></div>
+      </div>
+    </div>
+    <div class="tappa">
+      <div><div class="t-circle">2</div><div class="t-year">1745–1749</div></div>
+      <div class="t-body">
+        <div class="t-title">Il volto liberato: Arlecchino senza maschera</div>
+        <p class="t-text">Abolendo progressivamente la maschera anche per i personaggi comici, Goldoni libera l'attore e la sua espressività. Il volto scoperto consente la mimica reale, la psicologia emerge dalla fisicità. Arlecchino non è più un tipo fisso ma un servo in carne e ossa, con sentimenti veri.</p>
+        <p class="t-detail">Questa svolta è anche teorica: Goldoni sostiene che la maschera è una prigione per l'attore. Solo chi può mostrare il proprio viso può davvero recitare.</p>
+        <div class="t-tags"><span class="tag">Il servitore di due padroni (1745)</span><span class="tag">La vedova scaltra (1748)</span></div>
+      </div>
+    </div>
+    <div class="tappa">
+      <div><div class="t-circle">3</div><div class="t-year">1748–1753</div></div>
+      <div class="t-body">
+        <div class="t-title">Il personaggio psicologico</div>
+        <p class="t-text">I personaggi smettono di essere tipi fissi — il vecchio avaro, il servo furbo, il nobile stupido — e acquisiscono complessità interiore. Hanno un passato, motivazioni, contraddizioni. Cambiano nel corso della commedia. Le donne in particolare guadagnano spessore, autonomia morale, intelligenza strategica.</p>
+        <p class="t-detail">Mirandolina de <em>La Locandiera</em> (1753) è il vertice di questo processo: una protagonista che non si può ridurre ad alcun tipo precedente, capace di manipolare, riflettere, scegliere.</p>
+        <div class="t-tags"><span class="tag">La Locandiera (1753)</span><span class="tag">La famiglia dell'antiquario (1749)</span><span class="tag">Il bugiardo (1750)</span><span class="tag">La bottega del caffè (1750)</span></div>
+      </div>
+    </div>
+    <div class="tappa">
+      <div><div class="t-circle">4</div><div class="t-year">1750–1753</div></div>
+      <div class="t-body">
+        <div class="t-title">La sfida delle sedici commedie</div>
+        <p class="t-text">Nel 1750, in polemica con chi lo accusa di incapacità, Goldoni lancia una sfida pubblica: scriverà sedici commedie nuove in una sola stagione teatrale. Le mantiene tutte, dimostrando una capacità produttiva e inventiva straordinaria. È la consacrazione pubblica della riforma.</p>
+        <p class="t-detail">Tra queste sedici commedie figurano alcune delle sue opere migliori: <em>La bottega del caffè</em>, <em>Il bugiardo</em>, <em>La famiglia dell'antiquario</em>. Un tour de force che nessun drammaturgo europeo aveva mai tentato.</p>
+        <div class="t-tags"><span class="tag">La bottega del caffè (1750)</span><span class="tag">Il bugiardo (1750)</span><span class="tag">Il teatro comico (1750)</span></div>
+      </div>
+    </div>
+    <div class="tappa">
+      <div><div class="t-circle">5</div><div class="t-year">1753–1762</div></div>
+      <div class="t-body">
+        <div class="t-title">Il grande affresco sociale e il dialetto</div>
+        <p class="t-text">Goldoni allarga lo sguardo: non più solo famiglie borghesi, ma interi ambienti e ceti sociali. Il dialetto veneziano e chioggiotto entra in scena come lingua artistica, non come caricatura. Le commedie diventano affreschi sociologici di una precisione straordinaria.</p>
+        <p class="t-detail">Con <em>Le baruffe chiozzotte</em> il linguaggio popolare, vivo, ritmato dei pescatori di Chioggia diventa letteratura. Con <em>I rusteghi</em> e la <em>Trilogia della villeggiatura</em> Goldoni porta in scena le contraddizioni della borghesia veneziana con acutezza quasi antropologica.</p>
+        <div class="t-tags"><span class="tag">Le baruffe chiozzotte (1762)</span><span class="tag">I rusteghi (1760)</span><span class="tag">Sior Todero brontolon (1762)</span><span class="tag">Trilogia della villeggiatura (1761)</span></div>
+      </div>
+    </div>
+    <div class="tappa">
+      <div><div class="t-circle">6</div><div class="t-year">1762–1787</div></div>
+      <div class="t-body">
+        <div class="t-title">Parigi: la riforma diventa europea</div>
+        <p class="t-text">A Parigi Goldoni scrive direttamente in francese, dimostrando che la sua riforma non è provinciale ma universale. La lingua cambia; la poetica rimane intatta. Il teatro civile, realistico, borghese di Goldoni conquista la capitale culturale d'Europa.</p>
+        <p class="t-detail">Nelle <em>Memorie</em> (1787) Goldoni teorizza la propria poetica in modo sistematico, consegnando alla posterità un manifesto consapevole e lucido di tutto ciò che aveva fatto nel corso di cinquant'anni di teatro.</p>
+        <div class="t-tags"><span class="tag">Le Bourru bienfaisant (1771)</span><span class="tag">Memorie (1787)</span></div>
+      </div>
+    </div>
+
+    <h3 class="riv-section-title">Le dimensioni della riforma</h3>
+    <div class="riv-pillars">
+      <div class="riv-pillar"><span class="riv-pillar-icon">✍️</span><div class="riv-pillar-title">Dal canovaccio al testo scritto</div><p class="riv-pillar-text">Il dialogo scritto sostituisce l'improvvisazione. Il testo diventa patrimonio fisso, replicabile, trasmissibile: nasce la drammaturgia italiana moderna.</p></div>
+      <div class="riv-pillar"><span class="riv-pillar-icon">😶</span><div class="riv-pillar-title">L'abolizione della maschera</div><p class="riv-pillar-text">La maschera — fisica e psicologica — viene tolta. Il personaggio può esprimere emozioni reali, sfumature, contraddizioni. L'attore torna protagonista espressivo.</p></div>
+      <div class="riv-pillar"><span class="riv-pillar-icon">🧠</span><div class="riv-pillar-title">La psicologia dei personaggi</div><p class="riv-pillar-text">Da «tipo» a «individuo»: i personaggi goldoniani hanno una storia, motivazioni complesse, un'evoluzione nel corso della commedia. Non sono simboli ma persone.</p></div>
+      <div class="riv-pillar"><span class="riv-pillar-icon">🏙️</span><div class="riv-pillar-title">La borghesia come protagonista</div><p class="riv-pillar-text">Per la prima volta il mondo borghese — con i suoi valori, i suoi vizi, le sue contraddizioni — è al centro della scena. Non come caricatura, ma come realtà degna di rappresentazione.</p></div>
+      <div class="riv-pillar"><span class="riv-pillar-icon">🗣️</span><div class="riv-pillar-title">La lingua viva</div><p class="riv-pillar-text">Goldoni usa un italiano vivo, colloquiale, diversificato per ceto e personaggio. Il dialetto veneziano entra in scena come lingua artistica. La verosimiglianza linguistica è parte del realismo.</p></div>
+      <div class="riv-pillar"><span class="riv-pillar-icon">⚖️</span><div class="riv-pillar-title">Il teatro come critica sociale</div><p class="riv-pillar-text">La commedia non è solo intrattenimento: è analisi critica dei costumi, dei vizi, delle ipocrisie sociali. Il riso goldoniano è strumento di educazione civile.</p></div>
+      <div class="riv-pillar"><span class="riv-pillar-icon">🌍</span><div class="riv-pillar-title">L'universalità della riforma</div><p class="riv-pillar-text">Scrivendo per Venezia e poi per Parigi, Goldoni dimostra che il suo modello di teatro — realistico, borghese, psicologico — è valido in qualsiasi contesto culturale europeo.</p></div>
+    </div>
+  </div>
+  <footer class="dark"><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== MIRANDOLINA ===== -->
+<div id="page-mirandolina" class="page">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">V · Quinta sezione</p>
+      <h2 class="section-title">Il personaggio di <em>Mirandolina</em></h2>
+      <div class="ornament"><span>✦</span></div>
+      <p style="font-style:italic;color:var(--ink-light);font-size:1rem;margin-top:.8rem">La donna più moderna del teatro settecentesco</p>
+    </div>
+
+    <div class="mira-layout">
+      <div>
+        <h3 class="loc-stitle">Una protagonista rivoluzionaria</h3>
+        <p class="loc-text">Mirandolina è, nel panorama del teatro europeo del Settecento, una creatura straordinariamente moderna. Non è una eroina tragica, non è una ingenua innamorata, non è una servetta di commedia: è una donna adulta, autonoma, economicamente indipendente, che governa la propria vita con intelligenza e calcolo.</p>
+        <p class="loc-text">Erede di una locanda dal padre, Mirandolina non dipende da nessun uomo per la propria sopravvivenza. Questa indipendenza economica è la premessa della sua libertà psicologica: può permettersi di sedurre il Cavaliere per orgoglio, non per necessità. Può scegliere Fabrizio non per amore romantico, ma per convenienza e rispetto della volontà paterna.</p>
+      </div>
+      <div>
+        <div class="mira-quote">
+          <p>«Io non ho bisogno né dell'uno né dell'altro. Me la passo benissimo da me. Ho la mia locanda, ho i miei servitori, ho i miei ospiti, e non bramo altro.»</p>
+          <cite>Mirandolina, atto I scena I</cite>
+        </div>
+        <div class="mira-quote" style="margin-top:1.2rem">
+          <p>«La mia bellezza non è una dote che aspetto da nessuno. La porto con me, e so come usarla.»</p>
+          <cite>Mirandolina, atto II</cite>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="loc-stitle" style="margin-bottom:1.5rem">Le dimensioni del personaggio</h3>
+    <div class="theme-grid">
+      <div class="theme-card">
+        <span class="theme-icon">🧠</span>
+        <div class="theme-title">L'intelligenza strategica</div>
+        <p class="theme-text">Mirandolina non agisce per impulso ma per piano. La seduzione del Cavaliere è progettata e condotta con precisione: studia le sue debolezze (l'orgoglio, il bisogno di cure), le sfrutta sistematicamente, sa quando avanzare e quando ritirarsi. È una stratega, non una seduttrice istintiva.</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">🎭</span>
+        <div class="theme-title">La recitazione della debolezza</div>
+        <p class="theme-text">Il suo strumento più raffinato è il fingere vulnerabilità. Lo sviene davanti al Cavaliere, piange, si mostra bisognosa di protezione — tutto calcolato. Goldoni è lucido: la forza di Mirandolina sta nel saper sembrare debole quando le serve. È una riflessione sul potere della finzione.</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">⚖️</span>
+        <div class="theme-title">L'autonomia morale</div>
+        <p class="theme-text">Mirandolina ha un proprio codice etico: non vuole sposarsi per interesse (rifiuta il Marchese e il Conte), rispetta la volontà del padre scegliendo Fabrizio, non umilia inutilmente chi sconfigge. La sua autonomia non è amoralità: è rifiuto di sottomissione a regole imposte dall'esterno.</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">💼</span>
+        <div class="theme-title">L'identità professionale</div>
+        <p class="theme-text">Mirandolina si identifica prima di tutto con il proprio lavoro. La locanda non è uno sfondo: è il suo regno. La sua competenza professionale — cucinare, gestire gli ospiti, organizzare il servizio — è parte integrante del suo personaggio e fonte di rispetto da parte degli altri.</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">♟️</span>
+        <div class="theme-title">Il gioco del potere</div>
+        <p class="theme-text">La relazione tra Mirandolina e il Cavaliere è una lotta di potere mascherata da seduzione. Lei vuole dimostrare che nessun uomo è davvero immune al fascino femminile; lui vuole dimostrare il contrario. Vince lei — ma la vittoria non la esalta: la chiude con fredda lucidità.</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">🌸</span>
+        <div class="theme-title">La scena del ferro da stiro</div>
+        <p class="theme-text">Uno dei momenti più famosi della commedia: Mirandolina stirando la biancheria davanti al Cavaliere usa la domesticità come arma di seduzione. L'ordinarietà del gesto diventa erotica, la competenza casalinga diventa fascino. Goldoni capisce che la quotidianità può essere straordinariamente teatrale.</p>
+      </div>
+    </div>
+
+    <h3 class="loc-stitle" style="margin-top:2rem;margin-bottom:1rem">Mirandolina nella storia della letteratura</h3>
+    <p class="loc-text">Mirandolina non ha precedenti nel teatro italiano. Non è la servetta furba della Commedia dell'Arte (Colombina), né la grande amorosa della tragedia. È qualcosa di nuovo: una donna borghese, indipendente, consapevole. Per trovare personaggi paragonabili bisogna guardare al grande romanzo europeo del tardo Settecento.</p>
+    <p class="loc-text" style="margin-top:1rem">La critica moderna ha riletto Mirandolina come figura proto-femminista: non combatte il patriarcato frontalmente, ma lo aggira con intelligenza, usando le aspettative degli uomini come strumenti della propria libertà. Il finale — il matrimonio con Fabrizio — è stato interpretato in modi opposti: chi lo vede come una resa alle convenzioni, chi come una scelta razionale e libera.</p>
+    <p class="loc-text" style="margin-top:1rem">Leopardi, De Sanctis e Gramsci hanno scritto su Mirandolina; nel Novecento Strehler l'ha portata in scena con Valentina Cortese in una delle produzioni più celebri del teatro italiano. Il personaggio è rimasto vivo perché pone domande ancora aperte: su potere, autonomia, genere, lavoro.</p>
+  </div>
+  <footer><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== TEMI ===== -->
+<div id="page-temi" class="page bg-parchment">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">VI · Sesta sezione</p>
+      <h2 class="section-title">Temi della commedia e <em>raffigurazione sociale</em></h2>
+      <div class="ornament"><span>✦</span></div>
+    </div>
+
+    <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--ink);margin-bottom:1.5rem">I grandi temi goldoniani</h3>
+    <div class="theme-grid" style="margin-bottom:3rem">
+      <div class="theme-card">
+        <span class="theme-icon">💰</span>
+        <div class="theme-title">Il denaro e il merito</div>
+        <p class="theme-text">Il denaro è il grande motore nascosto delle commedie goldoniane. Non è condannato in sé: è la ricchezza onestamente guadagnata a essere valorizzata. L'avarizia (Pantalone, Sior Todero) è vizio; la gestione oculata è virtù borghese. Il merito conta più della nascita.</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">♀️</span>
+        <div class="theme-title">La condizione femminile</div>
+        <p class="theme-text">Le donne goldoniane sono tra le più complesse del teatro europeo settecentesco. Goldoni non le idealizza né le mortifica: le osserva con rispetto. Mirandolina, la vedova scaltra, le donne de <em>I rusteghi</em> — tutte combattono, con armi diverse, per spazi di libertà in una società patriarcale.</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">🎭</span>
+        <div class="theme-title">L'apparenza e la sostanza</div>
+        <p class="theme-text">Il Marchese di Forlipopoli ha titolo ma niente sostanza; il Conte d'Albafiorita ha denaro ma non nobiltà d'animo. Goldoni smonta sistematicamente le pretese: ciò che conta è quello che si è, non quello che si mostra di essere. La maschera sociale è tema continuo, non solo teatrale.</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">🤥</span>
+        <div class="theme-title">La menzogna e la finzione</div>
+        <p class="theme-text">Da <em>Il bugiardo</em> alla recitazione di Mirandolina, la finzione è tema centrale. Goldoni la analizza su più livelli: la menzogna patologica (Lelio il bugiardo), la recita strategica (Mirandolina), la maschera sociale. E riflette: fino a che punto il teatro stesso è finzione? Chi è veramente autentico?</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">🏛️</span>
+        <div class="theme-title">L'aristocrazia in declino</div>
+        <p class="theme-text">La nobiltà goldoniana è quasi sempre ridicola o parassitaria. I nobili sono vanitosi (Marchese di Forlipopoli), misogini chiusi nel proprio orgoglio (Cavaliere di Ripafratta), ancorati a privilegi non meritati. Goldoni non è sovversivo politicamente, ma il suo giudizio sulla nobiltà è impietoso.</p>
+      </div>
+      <div class="theme-card">
+        <span class="theme-icon">🤝</span>
+        <div class="theme-title">Il lavoro come dignità</div>
+        <p class="theme-text">Il lavoro — artigianale, commerciale, domestico — è valore positivo in Goldoni. Chi lavora è dignitoso; chi vive di rendita o di apparenze è sospetto. Mirandolina che stira il lenzuolo è più nobile del Cavaliere che la guarda con disprezzo. Una rivoluzione silenziosa di valori.</p>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--ink);margin-bottom:1.5rem">La raffigurazione sociale</h3>
+    <div class="social-grid">
+      <div class="social-card">
+        <div class="social-title">🏪 La borghesia mercantile</div>
+        <p class="social-text">È la classe protagonista assoluta del teatro goldoniano. Goldoni la ritrae con simpatia ma senza compiacenza: ne vede i pregi (laboriosità, concretezza, senso pratico) e i difetti (avarizia, meschinità, grettezza morale). Il borghese goldoniano non è un eroe: è un uomo con luci e ombre, esattamente come nella realtà.</p>
+      </div>
+      <div class="social-card">
+        <div class="social-title">⚜️ La nobiltà decaduta</div>
+        <p class="social-text">I nobili goldoniani sono quasi sempre figure negative o comiche. Portano titoli svuotati di contenuto, vivono al di sopra dei propri mezzi, si credono superiori per diritto di nascita. Il Marchese di Forlipopoli è il tipo compiuto: il nome pomposo, la tasca vuota, la vanità smisurata.</p>
+      </div>
+      <div class="social-card">
+        <div class="social-title">🎣 Il popolo veneziano</div>
+        <p class="social-text">Nei capolavori dialettali — <em>Le baruffe chiozzotte</em>, <em>I rusteghi</em> — Goldoni porta in scena il popolo con dignità e rispetto. I pescatori di Chioggia parlano, litigano, amano: sono persone vere, non macchiette folkloristiche. È un riconoscimento di umanità che nessun drammaturgo prima aveva concesso alle classi popolari.</p>
+      </div>
+      <div class="social-card">
+        <div class="social-title">👩‍🍳 Servi e artigiani</div>
+        <p class="social-text">I servi goldoniani — Truffaldino, Fabrizio, Arlecchino riformato — non sono più solo spalle comiche. Hanno una propria dignità, un punto di vista, a volte una saggezza pratica che manca ai loro padroni. Goldoni inizia a guardare la società dal basso, anticipando sensibilità che saranno proprie del romanzo realista ottocentesco.</p>
+      </div>
+    </div>
+
+    <h3 style="font-family:'Playfair Display',serif;font-size:1.4rem;color:var(--ink);margin:2rem 0 1rem">Il teatro come specchio totale della società</h3>
+    <p class="loc-text">La grandezza sociologica di Goldoni sta nel fatto che non isola mai un ceto: li fa interagire. La locanda di Mirandolina è lo spazio ideale perché nobilì, borghesi e servi si incontrano su un piano formalmente neutro. Questo crocevia di classi produce comicità, ma anche analisi: ogni personaggio rivela la propria classe d'origine nel modo in cui parla, si comporta, reagisce.</p>
+    <p class="loc-text" style="margin-top:1rem">Goldoni è il primo drammaturgo italiano a capire che la commedia può essere, al tempo stesso, intrattenimento popolare e documento antropologico. Questa duplice natura è la sua eredità più duratura.</p>
+  </div>
+  <footer><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== LINGUAGGIO ===== -->
+<div id="page-linguaggio" class="page">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">VII · Settima sezione</p>
+      <h2 class="section-title">Linguaggio e <em>Realismo</em></h2>
+      <div class="ornament"><span>✦</span></div>
+      <p style="font-style:italic;color:var(--ink-light);font-size:1rem;margin-top:.8rem">Come Goldoni reinventò la lingua del teatro italiano</p>
+    </div>
+
+    <h3 class="loc-stitle" style="margin-bottom:1.5rem">La questione della lingua</h3>
+    <p class="loc-text">Goldoni si trova davanti a un problema inedito: che lingua deve parlare il teatro realistico? Il teatro colto usa un italiano letterario artificioso; la Commedia dell'Arte si rifugia nei dialetti come caricatura regionale. Goldoni inventa una terza via: un italiano parlato, vivo, differenziato per personaggio e situazione, capace di sembrare autentico senza essere trascrizione fonografica.</p>
+    <p class="loc-text" style="margin-top:1rem">Questa scelta è rivoluzionaria: il linguaggio diventa il primo strumento di caratterizzazione psicologica e sociale. Come parla un personaggio dice tutto di chi è, da dove viene, cosa vuole.</p>
+
+    <div class="lang-grid" style="margin-top:2rem;margin-bottom:2.5rem">
+      <div class="lang-card">
+        <div class="lang-title">L'italiano parlato</div>
+        <p class="lang-text">Goldoni usa un italiano medio, colloquiale, liberato dalle incrostazioni letterarie. Le frasi sono brevi, dirette, con ritmo naturale. Non ci sono lunghissimi monologhi retorici: il dialogo è veloce, reattivo, come nella vita.</p>
+        <div class="lang-example">«Signor Cavaliere, lei è padrone di andar dove le pare.» — Mirandolina, risposta secca e finale.</div>
+      </div>
+      <div class="lang-card">
+        <div class="lang-title">Il dialetto come arte</div>
+        <p class="lang-text">Nelle commedie dialettali, il veneziano e il chioggiotto non sono colore folkloristico: sono la lingua autentica di un mondo reale. Goldoni trascrizione con cura fonetica e prosodica, costruendo ritmi e musicalità proprie di quelle parlate.</p>
+        <div class="lang-example">«Cossa xélo sto fato? Cossa se fa? Cossa se dise?» — Le baruffe chiozzotte, il ritmo convulso della lite.</div>
+      </div>
+      <div class="lang-card">
+        <div class="lang-title">La differenziazione per ceto</div>
+        <p class="lang-text">Ogni personaggio ha una propria voce linguistica. Il nobile parla con un italiano pomposo e pieno di formule; il borghese usa un italiano pratico e diretto; il servo usa espressioni popolari. La lingua è radiografia sociale.</p>
+        <div class="lang-example">Il Marchese: «La mia protezione è di più valore di qualunque regalo.» — vanità nobiliare in una frase.</div>
+      </div>
+      <div class="lang-card">
+        <div class="lang-title">Il ritmo teatrale</div>
+        <p class="lang-text">Goldoni ha un senso infallibile del ritmo scenico. Alterna battute brevissime a momenti distesi, crea ritardi e accelerazioni, usa le pause. La commedia funziona perché il tempo teatrale è sapientemente gestito.</p>
+        <div class="lang-example">Le scene di lite — le baruffe — sono costruite su un contrappunto di voci che si sovrappongono: teatro corale ante litteram.</div>
+      </div>
+      <div class="lang-card">
+        <div class="lang-title">L'ironia e il sottotesto</div>
+        <p class="lang-text">Goldoni è maestro dell'ironia: i personaggi dicono una cosa e intendono un'altra, o dicono una cosa di cui il pubblico conosce già il contrario. Il sottotesto — ciò che non viene detto ma si capisce — è una dimensione fondamentale del suo teatro.</p>
+        <div class="lang-example">Mirandolina che finge di svenire sapendo benissimo cosa fa: il pubblico ride perché condivide il suo segreto.</div>
+      </div>
+      <div class="lang-card">
+        <div class="lang-title">Il monologo interiore ante litteram</div>
+        <p class="lang-text">Nei prologhi e negli "a parte" goldoniani i personaggi rivelano il proprio pensiero reale, diverso da ciò che dicono sulla scena. È una forma primordiale di monologo interiore: il teatro mostra la distanza tra la maschera sociale e la coscienza individuale.</p>
+        <div class="lang-example">Mirandolina "a parte": rivela i propri calcoli mentre recita davanti al Cavaliere — teatro nel teatro.</div>
+      </div>
+    </div>
+
+    <h3 class="loc-stitle" style="margin-bottom:1.5rem">Il realismo goldoniano</h3>
+    <p class="loc-text">Il realismo di Goldoni non è naturalismo ottocentesco: non trascrive la realtà meccanicamente, ma la seleziona, la organizza, la illumina. La sua è una realtà interpretata: sceglie quale aspetto del comportamento umano portare in primo piano, sempre con uno scopo morale e comico insieme.</p>
+
+    <div class="ill-layout" style="margin-top:2rem">
+      <div class="ill-text">
+        <p>Il principio cardine è la <strong>verosimiglianza</strong>: ciò che accade sulla scena deve potere accadere nella vita reale. Non mostri, non magie, non eroi: persone normali in situazioni normali. Questa scelta apparentemente ovvia è, nel contesto del teatro settecentesco, una dichiarazione di guerra alla convenzione.</p>
+        <p>Goldoni porta in scena gesti quotidiani — stirare la biancheria, cucinare, discutere di soldi — trasformandoli in azioni teatrali. Il banale diventa significativo. È qui che il suo teatro anticipa il grande realismo europeo: in questa capacità di trovare dramma nella vita ordinaria.</p>
+        <p>Il realismo goldoniano è anche <strong>psicologico</strong>: i personaggi non si comportano in modo coerente con un "tipo" ma come farebbero persone vere — con contraddizioni, ripensamenti, debolezze improvvise. Il Cavaliere misogino che si innamora non è inverosimile: è esattamente quello che fanno gli uomini con i propri principi quando incontrano un'eccezione reale.</p>
+      </div>
+      <div>
+        <div class="pillar"><span class="pillar-icon">👁️</span><div class="pillar-content"><strong>Osservazione diretta</strong><span>Goldoni non inventa: osserva. Frequenta caffè, tribunali, botteghe, locande. Il suo teatro è alimentato da un archivio mentale di comportamenti reali.</span></div></div>
+        <div class="pillar"><span class="pillar-icon">🎯</span><div class="pillar-content"><strong>Motivazioni credibili</strong><span>Ogni azione ha una ragione comprensibile. Nessun personaggio fa cose immotivate. La causalità psicologica è rispettata con rigore quasi aristotelico.</span></div></div>
+        <div class="pillar"><span class="pillar-icon">🔄</span><div class="pillar-content"><strong>La contraddizione umana</strong><span>I personaggi goldoniani cambiano, cedono, si contraddicono. Non sono statue ma esseri in movimento, come nella vita. Il cambiamento è parte del realismo.</span></div></div>
+        <div class="pillar"><span class="pillar-icon">🌱</span><div class="pillar-content"><strong>Il dettaglio significativo</strong><span>Un gesto, un oggetto di scena, una parola scelta: Goldoni usa il dettaglio concreto per caratterizzare personaggi e situazioni. La realtà si rivela nei particolari.</span></div></div>
+      </div>
+    </div>
+  </div>
+  <footer><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== CITAZIONI ===== -->
+<div id="page-citazioni" class="page bg-parchment">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">VIII · Ottava sezione</p>
+      <h2 class="section-title">Teatro e <em>Mondo</em></h2>
+      <div class="ornament"><span>✦</span></div>
+      <p style="font-style:italic;color:var(--ink-light);font-size:1rem;margin-top:.8rem">Le voci di Goldoni e del suo tempo</p>
+    </div>
+    <div class="quotes-grid">
+      <div class="q-card"><div class="q-mark">"</div><p class="q-text">Ho avuto due libri: il Mondo e il Teatro. L'uno mi ha somministrato i caratteri, l'altro mi ha insegnato la pratica dello stile.</p><div class="q-source">Carlo Goldoni<span class="q-work">Memorie, Prefazione</span></div></div>
+      <div class="q-card"><div class="q-mark">"</div><p class="q-text">La Commedia deve essere lo specchio fedele della vita umana, e la vita è fatta di persone che sentono, che amano, che soffrono — non di maschere.</p><div class="q-source">Carlo Goldoni<span class="q-work">Prefazione alle commedie</span></div></div>
+      <div class="q-card"><div class="q-mark">"</div><p class="q-text">Il teatro è una scuola del mondo. Se vi si rappresentano i costumi con verità e con garbo, il pubblico imparerà ridendo.</p><div class="q-source">Carlo Goldoni<span class="q-work">Memorie</span></div></div>
+      <div class="q-card"><div class="q-mark">"</div><p class="q-text">Bisogna conoscere la natura umana per poterla imitare; bisogna conoscere i costumi del proprio paese per poterli correggere con la commedia.</p><div class="q-source">Carlo Goldoni<span class="q-work">Prefazione al teatro comico</span></div></div>
+      <div class="q-card"><div class="q-mark">"</div><p class="q-text">Goldoni è il padre del teatro moderno italiano. In lui la commedia per la prima volta respira l'aria vera della vita quotidiana.</p><div class="q-source">Francesco De Sanctis<span class="q-work">Storia della letteratura italiana</span></div></div>
+      <div class="q-card"><div class="q-mark">"</div><p class="q-text">In Goldoni la borghesia si riconosce per la prima volta degna di essere protagonista: nei suoi vizi e nelle sue virtù, senza maschere né eroismi.</p><div class="q-source">Carlo Dionisotti<span class="q-work">Critica letteraria</span></div></div>
+      <div class="q-card"><div class="q-mark">"</div><p class="q-text">Mirandolina è forse il personaggio femminile più complesso e moderno dell'intera commedia italiana prima dell'Ottocento.</p><div class="q-source">Giorgio Strehler<span class="q-work">Note di regia, Piccolo Teatro di Milano</span></div></div>
+      <div class="q-card"><div class="q-mark">"</div><p class="q-text">Goldoni non è un riformatore astratto: è un artigiano del teatro che conosce il suo pubblico e lo rispetta, costruendo la rivoluzione un riso alla volta.</p><div class="q-source">Cesare Segre<span class="q-work">Letteratura italiana, storia e testi</span></div></div>
+    </div>
+  </div>
+  <footer><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== LOCANDIERA ===== -->
+<div id="page-locandiera" class="page">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">IX · Nona sezione</p>
+      <h2 class="section-title"><em>La Locandiera</em></h2>
+      <div class="ornament"><span>✦</span></div>
+    </div>
+    <div class="loc-hero">
+      <div class="loc-title">La Locandiera</div>
+      <p class="loc-tagline">«Il capolavoro della commedia goldoniana»</p>
+      <div class="loc-meta">
+        <div><span class="loc-meta-label">Prima rappresentazione</span><span class="loc-meta-value">Venezia, 1753</span></div>
+        <div><span class="loc-meta-label">Teatro</span><span class="loc-meta-value">Sant'Angelo, Venezia</span></div>
+        <div><span class="loc-meta-label">Atti</span><span class="loc-meta-value">3 atti</span></div>
+        <div><span class="loc-meta-label">Lingua</span><span class="loc-meta-value">Italiano / Veneziano</span></div>
+      </div>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-full">
+        <h3 class="loc-stitle">📖 La trama</h3>
+        <p class="loc-text">Mirandolina è la giovane, intelligente e scaltra proprietaria di una locanda a Firenze, ereditata dal padre. Tra i suoi ospiti vi sono due nobili decaduti — il Marchese di Forlipopoli e il Conte d'Albafiorita — entrambi innamorati di lei e in competizione per conquistarla. Arriva però un terzo ospite, il Cavaliere di Ripafratta, misogino dichiarato e convinto che nessuna donna possa mai conquistare un uomo di spirito.</p>
+        <p class="loc-text">Mirandolina, punta nell'orgoglio, decide di sedurre il Cavaliere usando tutta la sua arte e intelligenza. Con dedizione e finzione sentimentale, riesce nell'impresa: il Cavaliere si innamora perdutamente. A quel punto, Mirandolina lo rifiuta con distacco e sposa il servitore Fabrizio — l'uomo scelto dal padre. La commedia si chiude con la sconfitta del misogino e l'affermazione dell'autonomia femminile.</p>
+      </div>
+      <div>
+        <h3 class="loc-stitle">👤 I personaggi</h3>
+        <ul class="pers-list">
+          <li><span class="pers-name">Mirandolina</span><span class="pers-desc">La locandiera. Intelligente, autonoma, padrona di sé. Incarna la nuova donna borghese del Settecento. → <button style="background:none;border:none;color:var(--red-velvet);cursor:pointer;font-family:inherit;font-size:.88rem;text-decoration:underline" onclick="showPage('mirandolina')">Approfondisci</button></span></li>
+          <li><span class="pers-name">Cavaliere di Ripafratta</span><span class="pers-desc">Nobile misogino. La sua caduta è il cuore comico e morale della commedia: l'uomo più convinto di non poter essere sedotto viene sedotto.</span></li>
+          <li><span class="pers-name">Marchese di Forlipopoli</span><span class="pers-desc">Nobile decaduto, vanitoso. Ha titolo ma niente soldi. Rappresenta l'aristocrazia svuotata che vive di apparenza.</span></li>
+          <li><span class="pers-name">Conte d'Albafiorita</span><span class="pers-desc">Borghese arricchito che ha comprato il titolo. Cerca di conquistare Mirandolina con doni materiali: il denaro come surrogato del sentimento.</span></li>
+          <li><span class="pers-name">Fabrizio</span><span class="pers-desc">Servitore fedele e geloso. Alla fine sposerà Mirandolina, non per amore romantico ma per convenienza razionale di entrambi.</span></li>
+          <li><span class="pers-name">Ortensia e Dejanira</span><span class="pers-desc">Due attrici girovaghe che creano complicazioni sentimentali con i due nobili, funzione di contrappunto comico.</span></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="loc-stitle">🏛️ L'ambientazione</h3>
+        <p class="loc-text">La commedia si svolge a <strong>Firenze</strong>, in una locanda. L'ambientazione è volutamente uno spazio borghese: un luogo di passaggio dove si incontrano classi sociali diverse, ideale per far emergere contraddizioni e conflitti. La locanda è il regno di Mirandolina: lei ne è la regina assoluta.</p>
+        <p class="loc-text">Goldoni sceglie Firenze — non Venezia — per creare una distanza ironica dalla propria città, parlare di vizi italiani in modo universale. La scenografia è semplice: cucina, sala, camere — gli spazi della vita quotidiana borghese che per la prima volta diventano spazio teatrale.</p>
+      </div>
+    </div>
+    <a href="https://www.youtube.com/results?search_query=La+Locandiera+Goldoni" target="_blank" rel="noopener noreferrer" class="yt-btn">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+      ▶ Guarda La Locandiera su YouTube
+    </a>
+  </div>
+  <footer><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== GLOSSARIO ===== -->
+<div id="page-glossario" class="page bg-cream-dark">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">X · Decima sezione</p>
+      <h2 class="section-title">Glossario <em>Goldoniano</em></h2>
+      <div class="ornament"><span>✦</span></div>
+    </div>
+    <div class="glos-grid">
+      <div class="glos-item"><div class="glos-term">Commedia dell'Arte</div><p class="glos-def">Forma teatrale italiana nata nel XVI secolo, basata su personaggi fissi (maschere), improvvisazione su canovacci e lazzi. Goldoni la riformò profondamente, sostituendo l'improvvisazione con testi scritti e i tipi fissi con personaggi psicologici.</p></div>
+      <div class="glos-item"><div class="glos-term">Canovaccio</div><p class="glos-def">Schema scritto dell'intreccio di una commedia dell'arte, con le situazioni principali di ogni scena ma senza dialoghi fissi. Gli attori improvvisavano i dialoghi sulla base del canovaccio. Goldoni lo sostituisce con il testo drammaturgico completo.</p></div>
+      <div class="glos-item"><div class="glos-term">Maschera</div><p class="glos-def">Personaggio tipizzato della Commedia dell'Arte con caratteristiche fisse: Arlecchino (servo bergamasco furbo), Pantalone (mercante veneziano avaro), il Dottore (bolognese pedante). Goldoni le abolisce gradualmente sostituendole con caratteri psicologici individuali.</p></div>
+      <div class="glos-item"><div class="glos-term">Lazzo (pl. lazzi)</div><p class="glos-def">Gag comica, trovata scenica o azione buffonesca inserita liberamente dagli attori. I lazzi erano spesso indipendenti dalla trama e servivano a strappare risate facili. Goldoni li elimina perché incompatibili con la coerenza psicologica dei personaggi.</p></div>
+      <div class="glos-item"><div class="glos-term">La Riforma</div><p class="glos-def">Il progetto artistico con cui Goldoni trasformò il teatro italiano: abolizione dell'improvvisazione, scrittura integrale dei testi, sostituzione delle maschere con personaggi realistici, rappresentazione della vita borghese. Durò oltre vent'anni (1738–1762).</p></div>
+      <div class="glos-item"><div class="glos-term">Verosimiglianza</div><p class="glos-def">Principio estetico illuminista fondamentale in Goldoni: il teatro deve sembrare reale, credibile. I personaggi devono parlare e agire come farebbero persone vere, in situazioni plausibili. Si contrappone all'inverosimiglianza della Commedia dell'Arte tradizionale.</p></div>
+      <div class="glos-item"><div class="glos-term">Carattere</div><p class="glos-def">Nel teatro goldoniano, la personalità individuale e coerente di un personaggio: non più una maschera fissa, ma un individuo con pregi, difetti, contraddizioni e un'evoluzione psicologica nel corso della commedia. Il "carattere" è l'asse portante della nuova drammaturgia.</p></div>
+      <div class="glos-item"><div class="glos-term">A parte</div><p class="glos-def">Battuta pronunciata dall'attore direttamente al pubblico, non udita dagli altri personaggi sulla scena. Goldoni lo usa per rivelare il pensiero reale dei personaggi (es. i calcoli di Mirandolina), creando una forma primordiale di monologo interiore e complicità con il pubblico.</p></div>
+      <div class="glos-item"><div class="glos-term">Teatro borghese</div><p class="glos-def">Nuovo genere teatrale frutto della riforma: commedie in cui protagonisti sono mercanti, artigiani, avvocati, locandiere. La classe borghese è al centro, i suoi valori (lavoro, merito, concretezza) sono esaminati con simpatia ma senza idealizzazione.</p></div>
+      <div class="glos-item"><div class="glos-term">Gozzi (Carlo)</div><p class="glos-def">Nobile veneziano (1720–1806), principale avversario di Goldoni. Difensore della Commedia dell'Arte tradizionale, scrisse le Fiabe teatrali (Turandot, L'amore delle tre melarance) in polemica diretta con la riforma goldoniana. La loro rivalità è uno dei grandi dibattiti culturali del Settecento italiano.</p></div>
+      <div class="glos-item"><div class="glos-term">Memorie</div><p class="glos-def">Autobiografia scritta da Goldoni in francese tra il 1784 e il 1787, pubblicata a Parigi in tre volumi. Fonte fondamentale sulla vita dell'autore e sulla sua poetica. Scritte da anziano, semi-dimenticato, sono anche una riflessione malinconica sul senso di una vita dedicata al teatro.</p></div>
+      <div class="glos-item"><div class="glos-term">Baruffe chiozzotte</div><p class="glos-def">Commedia del 1762 scritta interamente in dialetto veneziano-chioggiotto. Capolavoro del realismo popolare goldoniano: ritrae una lite tra le famiglie dei pescatori di Chioggia con straordinaria vivacità linguistica. Il dialetto non è caricatura ma lingua artistica autentica.</p></div>
+      <div class="glos-item"><div class="glos-term">Misoginia teatrale</div><p class="glos-def">Atteggiamento di disprezzo verso le donne che Goldoni porta in scena per smontarlo. Il Cavaliere di Ripafratta è il misogino goldoniano per eccellenza: convinto che le donne siano esseri inferiori, viene sconfitto proprio da una donna. Goldoni usa la misoginia come bersaglio comico e morale.</p></div>
+      <div class="glos-item"><div class="glos-term">Strehler (Giorgio)</div><p class="glos-def">Regista teatrale milanese (1921–1997), fondatore del Piccolo Teatro. Ha portato in scena molte commedie di Goldoni — tra cui <em>Arlecchino servitore di due padroni</em> e <em>La Locandiera</em> — in produzioni che hanno definito il canone della regia goldoniana nel Novecento.</p></div>
+    </div>
+  </div>
+  <footer><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<!-- ===== QUIZ ===== -->
+<div id="page-quiz" class="page bg-dark">
+  <div class="page-inner">
+    <div class="section-header">
+      <p class="section-number">XI · Undicesima sezione</p>
+      <h2 class="section-title light">Quiz su <em>Goldoni</em></h2>
+      <div class="ornament"><span>✦</span></div>
+      <p style="color:rgba(245,237,216,.6);font-style:italic;margin-top:.5rem;font-size:1rem">20 domande su biografia, teatro, Mirandolina e realismo</p>
+    </div>
+    <div class="quiz-wrap">
+      <div id="qz-main">
+        <div class="qz-counter" id="qz-counter">Domanda 1 / 20</div>
+        <div class="qz-bar"><div class="qz-fill" id="qz-fill" style="width:5%"></div></div>
+        <div class="qz-qcard"><p class="qz-qtext" id="qz-q"></p></div>
+        <div class="qz-opts" id="qz-opts"></div>
+        <div class="qz-fb" id="qz-fb"></div>
+        <div class="qz-nav">
+          <button class="qz-btn qz-prev" id="qz-prev" onclick="qNav(-1)" disabled>← Indietro</button>
+          <button class="qz-btn qz-next" id="qz-next" onclick="qNav(1)">Avanti →</button>
+        </div>
+      </div>
+      <div class="qz-score" id="qz-score">
+        <h3 style="font-family:'Playfair Display',serif;color:var(--gold-light);font-size:1.6rem">Quiz completato!</h3>
+        <div class="score-num" id="qz-scorenum">0/20</div>
+        <p class="score-txt" id="qz-scoretxt"></p>
+        <button class="qz-restart" onclick="qRestart()">Ricomincia il quiz</button>
+      </div>
+    </div>
+  </div>
+  <footer class="dark"><div class="footer-title">Il Teatro di Carlo Goldoni</div><p>Venezia 1707 — Parigi 1793</p></footer>
+</div>
+
+<script>
+// PAGE NAVIGATION
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById('page-'+id).classList.add('active');
+  window.scrollTo(0,0);
+  document.querySelectorAll('#nl li button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));
+  document.getElementById('nl').classList.remove('open');
+}
+
+// QUIZ — 20 domande aggiornate sui nuovi contenuti
+const Qs=[
+  // BIOGRAFIA
+  {q:"In quale città nacque Carlo Goldoni?", o:["Roma","Venezia","Firenze","Padova"], a:1, x:"Carlo Goldoni nacque a Venezia il 25 febbraio 1707."},
+  {q:"In quale anno fu rappresentata per la prima volta 'La Locandiera'?", o:["1745","1750","1753","1762"], a:2, x:"La Locandiera debuttò nel 1753 al Teatro Sant'Angelo di Venezia."},
+  {q:"In quale lingua scrisse Goldoni le sue Memorie?", o:["Italiano","Veneziano","Latino","Francese"], a:3, x:"Goldoni scrisse le Memorie in francese tra il 1784 e il 1787, dopo anni di vita a Parigi."},
+  // RIVOLUZIONE TEATRALE
+  {q:"Con quale commedia Goldoni scrisse per la prima volta integralmente la parte del protagonista (1738)?", o:["Il servitore di due padroni","Momolo cortesan","La vedova scaltra","Il bugiardo"], a:1, x:"Con 'Momolo cortesan' (1738) Goldoni redige per la prima volta la parte del protagonista per intero, lasciando il resto all'improvvisazione."},
+  {q:"Quante commedie si impegnò a scrivere Goldoni in una sola stagione, nel 1750?", o:["Otto","Dodici","Sedici","Venti"], a:2, x:"Nel 1750 Goldoni lanciò la sfida pubblica di scrivere sedici commedie in una sola stagione teatrale, mantenendo la promessa."},
+  {q:"Qual è la principale innovazione del Goldoni riformatore rispetto all'improvvisazione?", o:["Introdusse la musica in scena","Sostituì il canovaccio con il testo scritto integrale","Eliminò i personaggi servi","Portò le donne in scena per la prima volta"], a:1, x:"La riforma fondamentale di Goldoni è la sostituzione del canovaccio con il testo drammaturgico scritto integralmente, abolendo l'improvvisazione."},
+  {q:"In quale commedia del 1762 Goldoni usa per intero il dialetto chioggiotto?", o:["I rusteghi","La vedova scaltra","Le baruffe chiozzotte","Sior Todero brontolon"], a:2, x:"Le baruffe chiozzotte (1762) è scritta interamente nel dialetto dei pescatori di Chioggia, elevato a lingua artistica."},
+  // MIRANDOLINA
+  {q:"Come si chiama la protagonista della Locandiera?", o:["Rosaura","Mirandolina","Beatrice","Colombina"], a:1, x:"Mirandolina è la giovane, intelligente e autonoma proprietaria della locanda, protagonista assoluta della commedia."},
+  {q:"Di cosa ha ereditato Mirandolina la gestione?", o:["Un teatro","Una locanda","Un negozio di stoffe","Una pensione nobiliare"], a:1, x:"Mirandolina ha ereditato dal padre la proprietà e la gestione di una locanda a Firenze, che costituisce la sua indipendenza economica."},
+  {q:"Qual è il personaggio che Mirandolina decide di sedurre per orgoglio ferito?", o:["Marchese di Forlipopoli","Conte d'Albafiorita","Cavaliere di Ripafratta","Fabrizio"], a:2, x:"Mirandolina decide di sedurre il Cavaliere di Ripafratta, misogino convinto che nessuna donna possa conquistarlo, proprio per dimostrare il contrario."},
+  {q:"Come si chiama il gesto quotidiano con cui Mirandolina seduce il Cavaliere in una delle scene più famose?", o:["Cucina un piatto speciale","Suona il clavicembalo","Stira la biancheria davanti a lui","Ricama un fazzoletto"], a:2, x:"La scena del ferro da stiro è una delle più celebri: Mirandolina stira la biancheria davanti al Cavaliere, trasformando un gesto domestico ordinario in atto di seduzione."},
+  {q:"Chi sposa Mirandolina alla fine della commedia?", o:["Il Cavaliere di Ripafratta","Il Marchese di Forlipopoli","Il Conte d'Albafiorita","Fabrizio, il servitore"], a:3, x:"Mirandolina sposa Fabrizio, il suo servitore, rispettando la volontà del padre. Una scelta razionale, non romantica: autonomia e convenienza pratica."},
+  // TEMI E SOCIETA'
+  {q:"Quale classe sociale è la protagonista assoluta del teatro goldoniano?", o:["L'aristocrazia veneziana","Il clero","La borghesia mercantile","Il popolo dei pescatori"], a:2, x:"La borghesia mercantile — mercanti, artigiani, avvocati, locandiere — è la classe protagonista del teatro goldoniano, ritratta con simpatia ma senza idealizzazione."},
+  {q:"Come Goldoni ritrae generalmente la nobiltà nelle sue commedie?", o:["Come classe eroica e virtuosa","Come classe vanesia, ridicola o parassitaria","Con rispetto e deferenza assoluta","Come classe rivoluzionaria"], a:1, x:"I nobili goldoniani sono quasi sempre figure comiche o negative: vanitosi, decaduti, privi di sostanza reale. Il Marchese di Forlipopoli ne è il tipo compiuto."},
+  {q:"Qual è il tema centrale della commedia 'Il bugiardo'?", o:["La gelosia coniugale","La menzogna come vizio patologico","L'amore impossibile","La rivalità tra fratelli"], a:1, x:"'Il bugiardo' (1750) ha al centro la menzogna compulsiva come difetto morale e sociale, analizzata da Goldoni con ironia e acutezza psicologica."},
+  // LINGUAGGIO E REALISMO
+  {q:"Cosa significa 'a parte' nel teatro goldoniano?", o:["Una scena secondaria","Una battuta udita solo dal pubblico, non dagli altri personaggi","Un intervallo musicale","Una scena d'insieme corale"], a:1, x:"L''a parte' è una battuta pronunciata dall'attore direttamente al pubblico, non udita dagli altri personaggi. Goldoni lo usa per rivelare i veri pensieri dei personaggi."},
+  {q:"Quale principio estetico illuminista è fondamentale nel teatro goldoniano?", o:["Il sublime","La catarsi tragica","La verosimiglianza","Lo stile elevato"], a:2, x:"La verosimiglianza — il principio per cui ciò che accade in scena deve sembrare reale e credibile — è il cardine dell'estetica goldoniana, in contrapposizione all'inverosimiglianza della Commedia dell'Arte."},
+  {q:"Chi è il principale avversario artistico di Goldoni, difensore della Commedia dell'Arte?", o:["Pietro Metastasio","Carlo Gozzi","Vittorio Alfieri","Pietro Chiari"], a:1, x:"Carlo Gozzi, nobile veneziano, si oppose fermamente alla riforma goldoniana e scrisse le Fiabe teatrali (Turandot, L'amore delle tre melarance) in polemica diretta."},
+  {q:"Quale regista novecentesco ha definito il canone moderno della regia goldoniana con produzioni celebri al Piccolo Teatro di Milano?", o:["Luchino Visconti","Federico Fellini","Giorgio Strehler","Luca Ronconi"], a:2, x:"Giorgio Strehler (1921–1997), fondatore del Piccolo Teatro di Milano, ha portato in scena Goldoni — dall'Arlecchino alla Locandiera — in produzioni che hanno ridefinito il modo di leggere il teatro goldoniano."},
+  {q:"Quale commedia di Goldoni, scritta in francese nel 1771, conquistò il pubblico parigino?", o:["Le Bourru bienfaisant","La Locandiera tradotta","Les femmes savantes","L'avare vénitien"], a:0, x:"Le Bourru bienfaisant (1771), scritta direttamente in francese, fu un grande successo alla Comédie-Française di Parigi, dimostrando l'universalità della riforma goldoniana."}
+];
+
+let cur=0,ans=new Array(Qs.length).fill(null),done=new Array(Qs.length).fill(false);
+const L=['A','B','C','D'];
+
+function qRender(){
+  const q=Qs[cur];
+  document.getElementById('qz-counter').textContent=`Domanda ${cur+1} / ${Qs.length}`;
+  document.getElementById('qz-fill').style.width=`${((cur+1)/Qs.length)*100}%`;
+  document.getElementById('qz-q').textContent=q.q;
+  const opts=document.getElementById('qz-opts');
+  opts.innerHTML='';
+  q.o.forEach((o,i)=>{
+    const b=document.createElement('button');
+    b.className='qz-opt';
+    b.innerHTML=`<span class="opt-letter">${L[i]}</span>${o}`;
+    if(done[cur]){
+      b.classList.add('dis');
+      if(i===q.a) b.classList.add('ok');
+      else if(i===ans[cur]&&ans[cur]!==q.a) b.classList.add('no');
+    }
+    b.onclick=()=>qSel(i);
+    opts.appendChild(b);
+  });
+  const fb=document.getElementById('qz-fb');
+  if(done[cur]){
+    fb.className='qz-fb show '+(ans[cur]===q.a?'ok-fb':'no-fb');
+    fb.textContent=(ans[cur]===q.a?'✓ Corretto! ':'✗ Risposta errata. ')+q.x;
+  } else { fb.className='qz-fb'; fb.textContent=''; }
+  document.getElementById('qz-prev').disabled=cur===0;
+  document.getElementById('qz-next').textContent=cur===Qs.length-1?'Vedi risultato ✦':'Avanti →';
+}
+
+function qSel(i){
+  if(done[cur]) return;
+  ans[cur]=i; done[cur]=true; qRender();
+}
+
+function qNav(d){
+  const n=cur+d;
+  if(n<0) return;
+  if(n>=Qs.length){ qScore(); return; }
+  cur=n; qRender();
+}
+
+function qScore(){
+  const s=ans.reduce((a,v,i)=>a+(v===Qs[i].a?1:0),0);
+  document.getElementById('qz-main').style.display='none';
+  document.getElementById('qz-score').classList.add('show');
+  document.getElementById('qz-scorenum').textContent=`${s}/20`;
+  const c=['Riprendi il viaggio — Goldoni ha ancora molto da insegnarti!',
+           'Discreta prova. Rileggi le sezioni su Mirandolina e la Riforma.',
+           'Buona conoscenza! Qualche dettaglio sfugge ancora.',
+           'Ottimo! Conosci bene il teatro goldoniano.',
+           'Eccellente! Sei un vero esperto di Goldoni. 🎭'];
+  document.getElementById('qz-scoretxt').textContent=c[s<5?0:s<10?1:s<14?2:s<18?3:4];
+}
+
+function qRestart(){
+  cur=0; ans=new Array(Qs.length).fill(null); done=new Array(Qs.length).fill(false);
+  document.getElementById('qz-main').style.display='block';
+  document.getElementById('qz-score').classList.remove('show');
+  qRender();
+}
+
+qRender();
+</script>
+</body>
+</html>
